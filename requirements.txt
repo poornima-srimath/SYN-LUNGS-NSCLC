@@ -1,0 +1,52 @@
+# Software Requirements
+# Paper ID: 20262769 | IJIES
+# Authors: Poornima G, Anand L
+
+# Deep Learning Frameworks
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Medical Imaging AI
+nnunetv2>=2.2.0
+monai>=1.2.0
+
+# Scientific Computing
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+pandas>=2.0.0
+
+# Medical Image Processing
+SimpleITK>=2.2.0
+nibabel>=5.0.0
+pydicom>=2.3.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Uncertainty Quantification
+# Monte Carlo methods implemented in numpy/scipy (no extra package needed)
+
+# Radiomics (used with PiNS toolkit)
+pyradiomics>=3.0.0
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+einops>=0.6.0
+
+# Hardware
+# NVIDIA GPU with 16GB+ VRAM recommended (A100 40GB used in paper)
+# CUDA >= 11.8
+# cuDNN >= 8.6
+
+# Additional Tools (open source, separate installation)
+# nnU-Net v2    : pip install nnunetv2          (Apache 2.0)
+# MONAI         : pip install monai              (Apache 2.0)
+# PiNS toolkit  : https://huggingface.co/ft42/PiNS  (CC BY-NC 4.0)
+# DukeSeg       : https://gitlab.oit.duke.edu/cvit-public/dukeseg_public (Apache 2.0)
+#
+# SYN-LUNGS dataset: available from https://cvit.duke.edu/resources/
+# XCAT3/X-Lesions/DukeSim: used by Tushar et al. to build SYN-LUNGS;
+#   these require separate licenses from Duke University

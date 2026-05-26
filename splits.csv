@@ -1,0 +1,7 @@
+dataset,role,total_scans,nodules_used,split,access
+SYN-LUNGS,Synthetic training augmentation,1044,512 nodule-bearing + 532 nodule-free,80% train / 20% validation,https://cvit.duke.edu/resources/ (request)
+LUNA16,External detection test set,888,1186,External test only,https://luna16.grand-challenge.org/
+MSD Task06,Segmentation 5-fold CV evaluation,63,63,5-fold cross-validation,http://medicaldecathlon.com/
+DLCSD24,External classification test set,200,312,External test only,https://zenodo.org/records/13799069
+LIDC-IDRI,Supplementary training,290 scans (366 nodule cases),366 nodule cases,Supplementary training only,https://cancerimagingarchive.net/
+NLST subset,Malignancy model calibration (SYN-LUNGS),150,280,Distribution matching only (not used in training),Public NLST

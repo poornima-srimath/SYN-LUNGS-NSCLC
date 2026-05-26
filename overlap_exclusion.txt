@@ -1,0 +1,49 @@
+================================================================
+Patient-Level Overlap Exclusion Documentation
+Paper ID: 20262769 | IJIES
+Authors: Poornima G, Anand L
+================================================================
+
+BACKGROUND
+----------
+LUNA16 is a subset of the LIDC-IDRI dataset. Since 366 LIDC-IDRI
+nodule cases (from 290 CT scans) were used as supplementary training
+data, a patient-level duplicate exclusion check was performed to
+prevent data leakage between the training set and the LUNA16
+external test set.
+
+EXCLUSION PROCEDURE
+-------------------
+Step 1: All LUNA16 external test set scan UIDs were extracted
+        (888 scans total).
+Step 2: The 366 selected LIDC-IDRI supplementary training scan UIDs
+        were extracted (290 unique CT scans).
+Step 3: Cross-reference was performed between the two UID lists.
+Step 4: Any overlapping scan UIDs were excluded from LIDC-IDRI
+        training set prior to training.
+
+RESULT
+------
+Overlapping scans identified  : 0
+Final LIDC-IDRI training cases: 366 nodule cases (290 CT scans)
+Final LUNA16 test cases       : 888 scans — fully independent
+
+CONCLUSION
+----------
+No patient-level overlap exists between the LIDC-IDRI supplementary
+training cases and the LUNA16 external test set. The integrity of
+external validation results is confirmed.
+
+================================================================
+DATASET INDEPENDENCE SUMMARY
+
+Training data   : SYN-LUNGS     — 1,044 synthetic CT volumes
+                                   (512 nodule-bearing, 532 nodule-free)
+                  LIDC-IDRI     — 366 nodule cases (290 scans)
+                  MSD Task06    — 63 scans (5-fold CV only)
+
+External test   : LUNA16        — 888 scans (fully independent)
+                  DLCSD24       — 200 scans (fully independent)
+
+No scan appears in both training and external test sets.
+================================================================

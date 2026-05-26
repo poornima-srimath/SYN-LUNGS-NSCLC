@@ -1,0 +1,28 @@
+================================================================
+Random Seeds — Reproducibility Documentation
+Paper ID: 20262769 | IJIES
+Authors: Poornima G, Anand L
+================================================================
+
+All random seeds used in this work are listed below.
+Setting these seeds ensures reproducibility of all experiments.
+
+----------------------------------------------------------------
+Component                  | Seed | Framework
+----------------------------------------------------------------
+DukeSim CT simulation      |   42 | DukeSim (Tushar et al., 2025)
+X-Lesions nodule insertion  |  123 | X-Lesions (Tushar et al., 2025)
+nnU-Net training           |   42 | nnU-Net v2 (set via --npz flag)
+MONAI ResNet-3D training   |   42 | torch.manual_seed(42)
+VVUQ Monte Carlo           |   42 | numpy.random.seed(42)
+Train/Val split            |   42 | sklearn train_test_split(random_state=42)
+----------------------------------------------------------------
+
+Usage in code:
+  import numpy as np
+  import torch
+  np.random.seed(42)
+  torch.manual_seed(42)
+  torch.cuda.manual_seed_all(42)
+
+================================================================
